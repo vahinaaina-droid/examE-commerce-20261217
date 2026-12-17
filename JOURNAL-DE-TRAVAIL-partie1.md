@@ -35,8 +35,8 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `terminé` | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | Raitra | Vahina + chatGpt | `en cours` | |
-| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | `non fait` | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | |`non fait`| |
+| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | Raitra | Vahina + chatGpt | `terminé` | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
 
 ---
@@ -48,8 +48,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-|17/12/2026 | 09:14| | AINA NIRINA Ny Antsa Vahina | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |`app/views/partials/header.php`, `app/views/partials/footer.php`,`app/views/acceuil.php`,`app/views/acceuil.php`,`app/views/fiche.php`,`app/views/layout.php`| | partiel |
-| | | | | | | | | |
+|17/12/2026 | 09:14| 10:20| AINA NIRINA Ny Antsa Vahina | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |`app/views/partials/header.php`, `app/views/partials/footer.php`,`app/views/acceuil.php`,`app/views/fiche.php`,`app/views/layout.php`| | OK |
+|17/12/2026 | 10:12| 12:18| AHAMISON Raitra Lahatriniavo | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil|`app/models/ProduitModel.php`, `app/views/produits.php`,`app/views/fiche.php`| | OK |
 | | | | | | | | | |
 
 ---
@@ -62,28 +62,29 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 17/12/2026  11:15
+- **Auteur :** Raitra Lahatriniavo RAHAMISON
+- **Outil et modèle :** ChatGPT
+- **Étape concernée :** 2
+- **Objectif visé :** connaître la signification de l'erreur
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+#0 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/Flight.php(122): flight\Engine->__call('db', Array) #1 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/public/index.php(28): Flight::__callStatic('db', Array) #2 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/core/Dispatcher.php(320): {closure}() #3 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/Engine.php(659): flight\core\Dispatcher->execute(Object(Closure), Array) #4 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/core/FilteredCallable.php(52): flight\Engine->_start() #5 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/core/Dispatcher.php(105): flight\core\FilteredCallable->__invoke() #6 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/Engine.php(149): flight\core\Dispatcher->run('start', Array) #7 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/vendor/flightphp/core/flight/Flight.php(122): flight\Engine->__call('start', Array) #8 /home/raitra/ExamenPart1/examE-commerce-20261217/ecommerce/public/index.php(42): Flight::__callStatic('start', Array) #9 {main}
+je ne comprends pas
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ...L'erreur indique que tu utilises encore Flight::db() quelque part dans ton index.php.
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
-- **Modifications faites par l'étudiant et raison :**
+- **Modifications faites par l'étudiant et raison :**Flight::get('db') parce que ma façon d'écrire était fausse
 - **Vérification :** comment la réponse a été testée (exécution, comparaison avec la page correspondante de `template/version-A` dans le navigateur, lecture du code)
 - **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Explication personnelle :** en fait ,le code permet de récupérer les produits enregistrés dans la base de données SQLite grâce au modèle ProduitModel, puis de les transmettre à la vue pour les afficher sur la page Produits. Chaque produit affiche son image, son nom et son prix récupérés directement depuis la base de données.
 
 ### Prompt n° 2
 
