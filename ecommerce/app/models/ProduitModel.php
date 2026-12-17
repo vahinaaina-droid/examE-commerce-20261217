@@ -15,7 +15,7 @@ class ProduitModel
 
     public function getProduits()
     {
-        $sql = "SELECT * FROM PRODUITS";
+        $sql = "SELECT * FROM produit";
         return $this->db->query($sql)->fetchAll(PDO::FETCH_ASSOC);
     }
 
