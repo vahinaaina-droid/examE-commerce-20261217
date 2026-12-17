@@ -15,14 +15,16 @@ class ProduitModel
 
     public function getProduits()
     {
-        $sql = "SELECT * FROM PRODUITS";
+        $sql = "SELECT * FROM produit";
         return $this->db->query($sql)->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    public function getProduit($id)
+    public function getSingleProduit($id)
     {
-        $sql = "SELECT * FROM PRODUITS WHERE id= ?";
-        $res = db->execute($id);
-        return $this->db->query($res)->fetchAll(PDO::FETCH_ASSOC);
+        $sql = "SELECT * FROM produit WHERE id= ?";
+        $res = $this->db->prepare($sql);
+        $res->execute([$id]);
+
+        return $res->fetch(PDO::FETCH_ASSOC);
     }
 }

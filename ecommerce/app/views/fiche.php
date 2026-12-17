@@ -14,8 +14,8 @@
 <div style="display:flex;flex-direction:column;gap:24px">
 <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B4472B;font-weight:700">Hommes</span>
 <h1 style="margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:72px;line-height:1;letter-spacing:-.025em">Air Force <em>1 X</em></h1>
-<span style="font-family:'Fraunces',Georgia,serif;font-size:36px;color:#B4472B">$90.00</span>
-<p style="margin:0;font-size:18px;color:#4A433A;max-width:480px">Une basket basse blanche, un contrepoint noir au talon et à la semelle. Simple à porter, facile à associer.</p>
+<span style="font-family:'Fraunces',Georgia,serif;font-size:36px;color:#B4472B"><?=$produit['prix']?></span>
+<p style="margin:0;font-size:18px;color:#4A433A;max-width:480px"><?=$produit['descriptionProduit']?></p>
 
 <div style="border-top:1.5px solid #1F1B16;padding-top:28px;display:flex;flex-direction:column;gap:20px">
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px">
