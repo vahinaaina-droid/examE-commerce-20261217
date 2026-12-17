@@ -32,7 +32,7 @@ Flight::route('GET /produits', function () {
 
 // Fiche produit 
 Flight::route('GET /produit/@id:[0-9]+', function ($id) {
-    $model = new ProduitModel(Flight::db());
+    $model = new ProduitModel(Flight::get('db'));
     $produit = $model->getSingleProduit($id);
 
     Flight::render('fiche', ['produit'=> $produit], 'contenu');
