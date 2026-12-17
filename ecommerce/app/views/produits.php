@@ -11,7 +11,7 @@
 <section style="max-width:1280px;margin:0 auto;padding:32px 40px 64px">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:48px 28px">
 
-<a href="single-product.html" style="display:flex;flex-direction:column;gap:12px"><img src="assets/images/men-01.jpg" alt="Classic Spring" style="width:100%;aspect-ratio:370/390;object-fit:cover;border-radius:6px"><span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline"><span style="font-family:'Fraunces',Georgia,serif;font-size:24px">Classic Spring</span><span style="font-weight:700">$120.00</span></span></a>
+<a href="/produit/1" style="display:flex;flex-direction:column;gap:12px"><img src="assets/images/men-01.jpg" alt="Classic Spring" style="width:100%;aspect-ratio:370/390;object-fit:cover;border-radius:6px"><span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline"><span style="font-family:'Fraunces',Georgia,serif;font-size:24px">Classic Spring</span><span style="font-weight:700">$120.00</span></span></a>
 
 <?php foreach ($listeProduits as $p): ?>
     <a href="/produit" class="lienP">

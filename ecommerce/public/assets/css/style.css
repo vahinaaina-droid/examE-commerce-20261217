@@ -14,3 +14,254 @@ a:hover{color:#B4472B}
     object-fit:cover;
     border-radius:6px
 }
+.divSP{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(520px,100%),1fr));gap:64px;align-items:start}
+
+
+/* ================================
+   FICHE PRODUIT
+================================ */
+
+.fiche-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 40px 40px 96px;
+}
+
+/* Fil d'Ariane */
+
+.breadcrumb {
+    font-size: 13px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #6B6358;
+    margin-bottom: 32px;
+}
+
+.breadcrumb-current {
+    color: #1F1B16;
+    font-weight: 700;
+}
+
+/* Organisation principale */
+
+.divSP {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+}
+
+/* Images du produit */
+
+.fiche-images {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.fiche-image-main {
+    width: 100%;
+    aspect-ratio: 770 / 400;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.fiche-images-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.fiche-images-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Informations du produit */
+
+.fiche-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.fiche-categorie {
+    font-size: 13px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #B4472B;
+    font-weight: 700;
+}
+
+.fiche-titre {
+    margin: 0;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 1;
+    letter-spacing: -.025em;
+}
+
+.fiche-prix {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 36px;
+    color: #B4472B;
+}
+
+.fiche-description {
+    margin: 0;
+    font-size: 18px;
+    color: #4A433A;
+    max-width: 480px;
+}
+
+/* Commande et quantité */
+
+.fiche-commande {
+    border-top: 1.5px solid #1F1B16;
+    padding-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.quantite-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 32px;
+}
+
+.quantite-label {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.quantite-controle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.quantite-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1.5px solid #1F1B16;
+    background: transparent;
+    font: inherit;
+    font-size: 22px;
+    cursor: pointer;
+    color: #1F1B16;
+}
+
+.quantite-valeur {
+    min-width: 48px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* Total */
+
+.fiche-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 18px;
+}
+
+.fiche-total b {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Bouton panier */
+
+.btn-panier {
+    height: 60px;
+    background: #B4472B;
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* ================================
+   PRODUITS SUGGÉRÉS
+================================ */
+
+.suggestions-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px 112px;
+}
+
+.suggestions-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px 40px;
+    padding-top: 56px;
+    border-top: 1.5px solid #1F1B16;
+    margin-bottom: 40px;
+}
+
+.suggestions-header h2 {
+    margin: 0;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 400;
+    font-size: 48px;
+    letter-spacing: -.02em;
+}
+
+.suggestions-header h2 em {
+    color: #B4472B;
+}
+
+.suggestions-link {
+    font-weight: 700;
+    border-bottom: 2px solid #1F1B16;
+    padding: 6px 0;
+    font-size: 14px;
+}
+
+.suggestions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    gap: 28px;
+}
+
+.suggestion-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.suggestion-card img {
+    width: 100%;
+    aspect-ratio: 370 / 390;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.suggestion-infos {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.suggestion-nom {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 22px;
+}
+
+.suggestion-prix {
+    font-weight: 700;
+}
