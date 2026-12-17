@@ -10,8 +10,8 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
+| Promotion / groupe | DSP6 / 4947-5018 |
+| Date du TD | 17/12/2026 |
 | Dépôt Git (URL) | https://... |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
