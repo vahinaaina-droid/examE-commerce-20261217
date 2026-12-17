@@ -18,9 +18,9 @@
 
     <div class="produits-filtres">
         <a href="#" class="filtre-actif">Tout</a>
-        <a href="#">Femmes</a>
-        <a href="#">Hommes</a>
-        <a href="#">Enfants</a>
+        <?php foreach ($categories as $categorie) { ?>
+            <a href="/categorie/<?= htmlspecialchars($categorie['id']) ?>"><?= htmlspecialchars($categorie['nom']) ?></a>
+        <?php } ?>
     </div>
 
 </section>

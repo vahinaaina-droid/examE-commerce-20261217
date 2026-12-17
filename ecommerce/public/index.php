@@ -46,7 +46,8 @@ Flight::route('GET /', function () {
 Flight::route('GET /produits', function () {
     $produitModel = new ProduitModel(Flight::get('db'));
     $listeProduits = $produitModel->getProduits();
-    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits])]);
+    $modelCat = new Categorie(Flight::db());
+    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits, 'categories' => $modelCat -> liste_categories()])]);
 });
 
 // Fiche produit
@@ -65,6 +66,16 @@ Flight::route('GET /produit/@id:[0-9]+', function ($id) {
         'title' => 'Hexashop - Fiche produit'
     ]);
 });
+
+
+// Fiche categorie
+Flight::route('GET /categorie/@id_categorie:[0-9]+', function ($id_categorie) {
+    $produitModel = new ProduitModel(Flight::get('db'));
+    $listeProduits = $produitModel->getProduitsCategorie($id_categorie);
+    $modelCat = new Categorie(Flight::db());
+    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits, 'categories' => $modelCat -> liste_categories()])]);
+});
+
 
 // pour categories
 function page($vue, $data = [])

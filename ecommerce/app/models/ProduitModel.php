@@ -28,7 +28,7 @@ class ProduitModel
         return $res->fetch(PDO::FETCH_ASSOC);
     }
 
-    public function getProduitCategorie($id_categorie)
+    public function getProduitsCategorie($id_categorie)
     {
         $sql = "SELECT * FROM produit WHERE id_categorie= ?";
         $res = $this->db->prepare($sql);
