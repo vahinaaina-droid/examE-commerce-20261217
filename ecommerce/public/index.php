@@ -37,12 +37,18 @@ Flight::route('GET /produits', function () {
     Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits])]);
 });
 
-// Fiche produit 
+// Fiche produit
 Flight::route('GET /produit/@id:[0-9]+', function ($id) {
-    $produitModel = new ProduitModel(Flight::get('db'));
-    $produit = $produitModel->getSingleProduit($id);
+    $model = new ProduitModel(Flight::get('db'));
 
-    Flight::render('fiche', ['produit'=> $produit], 'contenu');
+    $produit = $model->getSingleProduit($id);
+    $autreProduit = $model->getProduits();
+
+    Flight::render('fiche', [
+        'produit' => $produit,
+        'autreProduit' => $autreProduit
+    ], 'contenu');
+
     Flight::render('layout', [
         'title' => 'Hexashop - Fiche produit'
     ]);

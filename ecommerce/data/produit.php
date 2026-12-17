@@ -5,41 +5,31 @@ $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 $pdo->exec('DROP TABLE IF EXISTS produit');
 $pdo->exec('CREATE TABLE produit (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    image1 TEXT,
-    image2 TEXT,
-    image3 TEXT,
-    categorie TEXT NOT NULL,
+    photo TEXT,
+    id_categorie INTEGER,
     nom TEXT NOT NULL,
     prix REAL NOT NULL,
-    descriptionProduit TEXT NOT NULL,
-    quantite INTEGER NOT NULL
+    description TEXT
 )');
 $st = $pdo->prepare(
-    'INSERT INTO produit
-    (image1, image2, image3,categorie, nom, prix, descriptionProduit, quantite)
-    VALUES (?, ?, ?, ?, ?, ?, ? , ?)'
+    'INSERT INTO produit (nom, prix, description, photo, id_categorie)
+     VALUES (?, ?, ?, ?, ?)'
 );
-foreach ([
-    [
-        '/assets/images/men-02.jpg',
-        '/assets/images/single-product-01.jpg',
-        '/assets/images/single-product-02.jpg',
-        'Hommes',
-        'Air Force 1 X',
-        90.00,
-        'Une basket basse blanche, un contrepoint noir au talon et à la semelle. Simple à porter, facile à associer.',
-        1
-    ],
-    [
-        '/assets/images/men-01.jpg',
-        '/assets/images/single-product-01.jpg',
-        '/assets/images/single-product-02.jpg',
-        'Hommes',
-        'Air Force 1 X',
-        90.00,
-        'Une basket basse blanche, un contrepoint noir au talon et à la semelle. Simple à porter, facile à associer.',
-        1
-    ]
-] as $row) {
+
+$produits = [
+    ['New Green Jacket', 75.00, 'Veste verte, coupe droite.', '/assets/images/women-01.jpg', 1],
+    ['Classic Dress', 45.00, 'Robe simple, du jour au soir.', '/assets/images/women-02.jpg', 1],
+    ['Spring Collection', 130.00, 'Ensemble de printemps.', '/assets/images/women-03.jpg', 1],
+
+    ['Classic Spring', 120.00, 'Tenue de printemps.', '/assets/images/men-01.jpg', 2],
+    ['Air Force 1 X', 90.00, 'Basket basse blanche, talon et semelle noirs.', '/assets/images/men-02.jpg', 2],
+    ['Love Nana \'20', 150.00, 'Sweat à capuche.', '/assets/images/men-03.jpg', 2],
+
+    ['School Collection', 80.00, 'Tenue d\'école.', '/assets/images/kid-01.jpg', 3],
+    ['Summer Cap', 12.00, 'Casquette d\'été.', '/assets/images/kid-02.jpg', 3],
+    ['Classic Kid', 30.00, 'Tenue enfant, résistante.', '/assets/images/kid-03.jpg', 3]
+];
+
+foreach ($produits as $row) {
     $st->execute($row);
 }
