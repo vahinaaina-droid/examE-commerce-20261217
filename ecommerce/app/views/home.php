@@ -48,6 +48,13 @@
     </div>
 
 </section>
+<div class="div-bande-categorie-home">
+    <div class="bande-categorie-home">
+    <?php foreach ($categories as $categorie) { ?>
+        <span><?= htmlspecialchars($categorie['nom']) ?></span>
+    <?php } ?>
+    </div>
+ </div>
 <!-- Univers -->
 
 <section class="univers-section">

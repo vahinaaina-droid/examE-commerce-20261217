@@ -1072,3 +1072,19 @@ a:hover{color:#B4472B}
         height: 40px;
     }
 }
+
+.div-bande-categorie-home {
+    background:#4F5B3A;color:#F5EFE6;overflow:hidden
+}
+.bande-categorie-home{
+    max-width:1280px;
+    margin:0 auto;
+    padding:34px 40px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:12px 40px;
+    font-family:'Fraunces',Georgia,serif;
+    font-style:italic;
+    font-size:40px
+}
