@@ -88,27 +88,31 @@ je ne comprends pas
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 27/12/2026 10:44
+- **Auteur :** Vahina AINA NIRINA
+- **Outil et modèle :** ChatGPT
+- **Étape concernée :** 0
+- **Objectif visé :** comprendre l'erreur dans le terminal
 
 **Prompt envoyé :**
 
 ```text
+autoload.php' (include_path='.:/usr/share/php') in /home/itu/S3/web-git/TD-partie-1/projet/examE-commerce-20261217/ecommerce/public/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/itu/S3/web-git/TD-partie-1/projet/examE-commerce-20261217/ecommerce/public/index.php on line 2
 ```
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+> L'erreur indique que PHP n'arrive pas à trouver le fichier autoload.php appelé à la ligne 2 de ton fichier public/index.php.
 
-**Utilisation de la réponse :**
+**Utilisation de la réponse :**il manquais le fichier vendor dans le dossier
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
+- **Modifications faites par l'étudiant et raison :**copie du fichier vendor dans le projet, il manquais le fichier vendor dans le projet
+- **Vérification :**taper ls dans le terminal pour lister les fichier present et rafraichir la page
 - **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+- **Explication personnelle :**Le projet manquais un fichier qui permettait au projet d'utiliser le flight
 
 *(ajouter autant de blocs que nécessaire)*
 
@@ -116,8 +120,8 @@ je ne comprends pas
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | E1 | 2 | correction de l'ecriture de Flight::db | |
+| 2 | E2 | 0 | copie du fichier vendor apres comprehension | |
 
 ---
 
@@ -125,7 +129,7 @@ je ne comprends pas
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 2027/12/17 | E1 | 0 | Transformation des fichier en view et mettre tou style dans le fichier style.css | | | |
 
 ---
 
@@ -141,8 +145,8 @@ git shortlog -sne --all
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
-| | | | |
+| E1 | | 50 | 0 - 3 (etape 3 pas complet ) |
+| E2 | | 50 | 2 |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
@@ -168,14 +172,14 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
-- [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test (catégories et produits)
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
-- [ ] Les pages d'accueil, de liste et de fiche sont fidèles à `index.html`, `products.html` et `single-product.html` (couleurs, polices, images)
-- [ ] Les chemins des images et des feuilles CSS commencent par `/` et les styles sont dans `public/assets/css/`
-- [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
+- [x] Les messages de commit suivent le format `[etape-N] description courte`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test (catégories et produits)
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Les pages d'accueil, de liste et de fiche sont fidèles à `index.html`, `products.html` et `single-product.html` (couleurs, polices, images)
+- [x] Les chemins des images et des feuilles CSS commencent par `/` et les styles sont dans `public/assets/css/`
+- [x] Les sections 2, 3, 4 et 6 sont remplies
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Les lignes d'exemple ont été supprimées
