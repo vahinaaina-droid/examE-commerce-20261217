@@ -23,16 +23,14 @@ Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
 Flight::set('flight.log_errors', true);
 
-$modelCat = new Categorie(Flight::db());
-Flight::render('partials/header', ['categories' => $modelCat -> liste_categories()], 'header');
+Flight::render('partials/header', ['categories' => $cats], 'header');
 Flight::render('partials/footer', [], 'footer');
 
 // Page d'accueil
 Flight::route('GET /', function () {
     $produitModel = new ProduitModel(Flight::db());
     $listeProduit = $produitModel->getProduits();
-    $modelCat = new Categorie(Flight::db());
-    Flight::render('home', ['listeProduit' => $listeProduit, 'categories' => $modelCat -> liste_categories()], 'contenu');
+    Flight::render('home', ['listeProduit' => $listeProduit], 'contenu');
     Flight::render('layout', [
         'title' => 'Hexashop - Atelier éditorial'
     ]);
@@ -45,9 +43,9 @@ Flight::route('GET /', function () {
 
 // Page de tous les produits 
 Flight::route('GET /produits', function () {
-    $produitModel = new ProduitModel(Flight::db());
-    $listeProduit = $produitModel->getProduits();
-    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduit])]);
+    $produitModel = new ProduitModel(Flight::get('db'));
+    $listeProduits = $produitModel->getProduits();
+    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduit' => $listeProduits])]);
 });
 
 // Fiche produit
@@ -68,16 +66,16 @@ Flight::route('GET /produit/@id:[0-9]+', function ($id) {
 });
 
 // pour categories
-// function page($vue, $data = [])
-// {
-//     $categorieModel = new Categorie(Flight::db());
-//     $categories = $categorieModel->liste_categories();
-//     $data['categories'] = $categories;
-//     Flight::render('partials/header', ['categories' => $categories], 'header');
-//     Flight::render('partials/footer', ['categories' => $categories], 'footer');
-//     Flight::render($vue, $data, 'contenu');
-//     Flight::render('layout', [
-//         'title' => $data['title']
-//     ]);
-// }
+function page($vue, $data = [])
+{
+    $categorieModel = new Categorie(Flight::get('db'));
+    $categories = $categorieModel->liste_categories();
+    $data['categories'] = $categories;
+    Flight::render('partials/header', ['categories' => $categories], 'header');
+    Flight::render('partials/footer', ['categories' => $categories], 'footer');
+    Flight::render($vue, $data, 'contenu');
+    Flight::render('layout', [
+        'title' => $data['title']
+    ]);
+}
 Flight::start();
