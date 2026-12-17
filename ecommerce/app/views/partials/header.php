@@ -1,4 +1,4 @@
-<?php var_dump($categories); ?>
+<!-- <?php var_dump($categories); ?> -->
 <div style="background:#F5EFE6;color:#1F1B16;font-family:'DM Sans',system-ui,sans-serif;line-height:1.5">
 
 <div style="background:#1F1B16;color:#F5EFE6;text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:12px 24px">Livraison offerte dès 100 $ · Nouvelle collection de printemps</div>

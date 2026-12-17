@@ -29,7 +29,7 @@
 
     <div class="produits-grid">
 
-        <?php foreach ($listeProduit as $p){ ?>
+        <?php foreach ($listeProduits as $p){ ?>
 
             <a href="/produit/<?=$p['id']?>" class="produits-card">
 

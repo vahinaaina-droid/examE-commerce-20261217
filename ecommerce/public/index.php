@@ -22,8 +22,8 @@ Flight::set('db', $pdo);
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
 Flight::set('flight.log_errors', true);
-
-Flight::render('partials/header', ['categories' => $cats], 'header');
+$modelCat = new Categorie(Flight::db());
+Flight::render('partials/header', ['categories' => $modelCat->liste_categories()], 'header');
 Flight::render('partials/footer', [], 'footer');
 
 // Page d'accueil
@@ -46,7 +46,7 @@ Flight::route('GET /', function () {
 Flight::route('GET /produits', function () {
     $produitModel = new ProduitModel(Flight::get('db'));
     $listeProduits = $produitModel->getProduits();
-    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduit' => $listeProduits])]);
+    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits])]);
 });
 
 // Fiche produit
