@@ -19,7 +19,7 @@ Flight::route('GET /', function () {
 
 // Page de tous les produits 
 Flight::route('GET /produits', function () {
-    Flight::render('produits', [ProduitModel::class, 'getProduits'], 'contenu');
+    Flight::render('produits', ['listeProduits' => ProduitModel::class, 'getProduits'], 'contenu');
     Flight::render('layout', [
         'title' => 'Hexashop - Produits'
     ]);
