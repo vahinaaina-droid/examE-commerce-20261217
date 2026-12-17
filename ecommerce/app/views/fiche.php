@@ -7,13 +7,12 @@
     </div>
 
     <div class="divSP">
-
         <div class="fiche-images">
-            <img src="<?=$produit['image2']?>" alt="Basket blanche à talon noir, vue de profil" class="fiche-image-main">
+            <img src="<?=$produit['photo']?>" alt="Basket blanche à talon noir, vue de profil" class="fiche-image-main">
 
             <div class="fiche-images-grid">
-                <img src="<?=$produit['image3']?>" alt="Basket portée avec un pantalon beige">
-                <img src="<?=$produit['image1']?>" alt="Homme en veste en jean et baskets blanches">
+                <img src="<?=$produit['photo']?>" alt="Basket portée avec un pantalon beige">
+                <img src="<?=$produit['photo']?>" alt="Homme en veste en jean et baskets blanches">
             </div>
         </div>
 
@@ -29,7 +28,7 @@
             </span>
 
             <p class="fiche-description">
-                <?=$produit['descriptionProduit']?>
+                <?=$produit['description']?>
             </p>
 
             <div class="fiche-commande">
