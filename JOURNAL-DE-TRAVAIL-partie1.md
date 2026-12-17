@@ -34,7 +34,7 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `en cours` | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `terminé` | |
 | 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | |  | `en cours` | |
 | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | `non fait` | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
