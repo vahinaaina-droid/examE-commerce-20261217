@@ -5,6 +5,11 @@ Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
 Flight::set('flight.log_errors', true);
 
+Flight::render('partials/header', ['categories' => $cats], 'header');
+Flight::render('partials/footer', [], 'footer');
+Flight::render('home', [], 'contenu');
+Flight::render('layout', ['titre' => 'Accueil']);
+
 // Page d'accueil
 Flight::route('GET /', function () {
     Flight::render('layout', [
