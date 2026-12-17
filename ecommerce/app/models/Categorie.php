@@ -27,4 +27,5 @@ class Categorie
 
         return $res->fetch(PDO::FETCH_ASSOC);
     }
+    
 }

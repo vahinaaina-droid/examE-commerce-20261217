@@ -1,11 +1,20 @@
 <?php
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
 require __DIR__ . '/../vendor/autoload.php';
 require __DIR__ . '/../app/models/ProduitModel.php';
 use app\models\ProduitModel;
 require __DIR__ . '/../app/models/Categorie.php';
 use app\models\Categorie;
 
-$pdo = new PDO('sqlite:' . __DIR__ . '/../data/produit.sqlite');
+$pdo = new PDO('sqlite:' . __DIR__ . '/../data/shop.db');
+Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], function
+($pdo) {
+$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+$pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+});
+
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
 Flight::set('db', $pdo);
@@ -41,7 +50,7 @@ Flight::route('GET /produits', function () {
 
 // Fiche produit
 Flight::route('GET /produit/@id:[0-9]+', function ($id) {
-    $model = new ProduitModel(Flight::get('db'));
+    $model = new ProduitModel(Flight::db());
 
     $produit = $model->getSingleProduit($id);
     $autreProduit = $model->getProduits();

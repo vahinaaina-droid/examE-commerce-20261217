@@ -1,3 +1,4 @@
+<!-- <?php var_dump($listeProduits); ?> -->
 <section class="produits-intro">
 
     <div class="produits-breadcrumb">
