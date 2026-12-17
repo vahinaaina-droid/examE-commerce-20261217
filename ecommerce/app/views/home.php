@@ -1,18 +1,3 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HexaShop - Atelier éditorial</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
-
-</head>
-<body>
-<div style="background:#F5EFE6;color:#1F1B16;font-family:'DM Sans',system-ui,sans-serif;line-height:1.5">
-
-<div style="background:#1F1B16;color:#F5EFE6;text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:12px 24px">Livraison offerte dès 100 $ · Nouvelle collection de printemps</div>
-
 <section style="max-width:1280px;margin:0 auto;padding:48px 40px 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(480px,100%),1fr));gap:48px;align-items:center">
 <div style="display:flex;flex-direction:column;gap:28px">
 <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B4472B;font-weight:700">Boutique en ligne · Mode femme, homme, enfant</span>
@@ -99,7 +84,3 @@
 <button type="button" style="height:56px;background:#1F1B16;color:#F5EFE6;border:0;border-radius:999px;padding:0 32px;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Je m'abonne</button>
 </form>
 </section>
-
-</div>
-</body>
-</html>
