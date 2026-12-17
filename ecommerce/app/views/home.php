@@ -16,7 +16,7 @@
         </p>
 
         <div class="hero-actions">
-            <a href="products.html" class="btn-primary">
+            <a href="/produits" class="btn-primary">
                 Découvrir la collection
             </a>
 
