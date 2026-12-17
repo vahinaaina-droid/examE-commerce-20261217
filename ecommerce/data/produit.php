@@ -39,7 +39,7 @@ foreach ([
         90.00,
         'Une basket basse blanche, un contrepoint noir au talon et à la semelle. Simple à porter, facile à associer.',
         1
-    ],
+    ]
 ] as $row) {
     $st->execute($row);
 }
