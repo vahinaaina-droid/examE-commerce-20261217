@@ -21,8 +21,8 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | RAHAMISON |Raitra Lahatriniavo | 4947 | rrahamison@gmail.com |raitra08 rrahamison@gmail.com|
+| 2 | AINA NIRINA| Ny Antsa Vahina| 5018| vahinaainanirina@gmail.com| vahinaaina-droid  vahinaainanirina@gmail.com|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -35,7 +35,7 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `terminé` | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | |  | `en cours` | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | Raitra | Vahina + chatGpt | `en cours` | |
 | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | `non fait` | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
 
