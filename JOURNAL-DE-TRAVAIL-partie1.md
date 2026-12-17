@@ -10,9 +10,9 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | DS Prom 6 |
+| Date du TD | 17 Decembre 2026 |
+| Dépôt Git (URL) | https://github.com/vahinaaina-droid/examE-commerce-20261217.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
