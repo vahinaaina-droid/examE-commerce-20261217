@@ -1,110 +1,109 @@
 <section class="hero-section">
+
     <div class="hero-content">
+
         <span class="hero-subtitle">
             Boutique en ligne · Mode femme, homme, enfant
         </span>
+
+        <h1 class="hero-title">
+            Les détails font
+            <em>toute la différence.</em>
+        </h1>
+
+        <p class="hero-description">
+            Des pièces choisies une à une, des coupes simples et des matières qui durent. Bienvenue chez Hexashop.
+        </p>
+
+        <div class="hero-actions">
+            <a href="products.html" class="btn-primary">
+                Découvrir la collection
+            </a>
+
+            <a href="#nouveautes" class="btn-link">
+                Voir les nouveautés
+            </a>
+        </div>
+
     </div>
+
+    <div class="hero-images">
+
+        <img src="assets/images/left-banner-image.jpg"
+             alt="Femme en robe bordeaux avec des sacs de shopping"
+             class="hero-image-main">
+
+        <img src="assets/images/baner-right-image-01.jpg"
+             alt="Femme avec lunettes et sac"
+             class="hero-image-round">
+
+        <img src="assets/images/explore-image-01.jpg"
+             alt="Sac matelassé et accessoires"
+             class="hero-image-small">
+
+        <div class="hero-badge">
+            Nouvelle collection
+        </div>
+
+    </div>
+
 </section>
-
-    <h1 class="hero-title">
-        Les détails font
-        <em>toute la différence.</em>
-    </h1>
-
-    <p class="hero-description">
-        Des pièces choisies une à une, des coupes simples et des matières qui durent. Bienvenue chez Hexashop.
-    </p>
-
-    <div class="hero-actions">
-        <a href="products.html" class="btn-primary">Découvrir la collection</a>
-        <a href="#nouveautes" class="btn-link">Voir les nouveautés</a>
-    </div>
-</div>
-
-<div class="hero-images">
-    <img src="assets/images/left-banner-image.jpg"
-         alt="Femme en robe bordeaux avec des sacs de shopping"
-         class="hero-image-main">
-
-    <img src="assets/images/baner-right-image-01.jpg"
-         alt="Femme avec lunettes et sac"
-         class="hero-image-round">
-
-    <img src="assets/images/explore-image-01.jpg"
-         alt="Sac matelassé et accessoires"
-         class="hero-image-small">
-
-    <div class="hero-badge">Nouvelle collection</div>
-</div>
-
-</section>
-
-<!-- Catégories -->
-
-<div class="category-band">
-    <div class="category-band-content">
-        <span>Femmes</span>
-        <span>Hommes</span>
-        <span>Enfants</span>
-        <span>Accessoires</span>
-    </div>
-</div>
-
 <!-- Univers -->
 
 <section class="univers-section">
+
     <div class="section-header">
+
         <h2>
             Quatre façons<br>
             de s'habiller.
         </h2>
+
+        <p>
+            Chaque univers a sa collection, ses coupes et ses nouveautés de la saison.
+        </p>
+
     </div>
-</section>
 
-    <p>
-        Chaque univers a sa collection, ses coupes et ses nouveautés de la saison.
-    </p>
-</div>
+    <div class="univers-grid">
 
-<div class="univers-grid">
+        <a href="#femmes" class="univers-card">
+            <img src="assets/images/women-01.jpg" alt="Femmes">
 
-    <a href="#femmes" class="univers-card">
-        <img src="assets/images/women-01.jpg" alt="Femmes">
+            <span class="univers-infos">
+                <span>Femmes</span>
+                <small>01</small>
+            </span>
+        </a>
 
-        <span class="univers-infos">
-            <span>Femmes</span>
-            <small>01</small>
-        </span>
-    </a>
+        <a href="#hommes" class="univers-card univers-card-offset">
+            <img src="assets/images/men-02.jpg" alt="Hommes">
 
-    <a href="#hommes" class="univers-card univers-card-offset">
-        <img src="assets/images/men-02.jpg" alt="Hommes">
+            <span class="univers-infos">
+                <span>Hommes</span>
+                <small>02</small>
+            </span>
+        </a>
 
-        <span class="univers-infos">
-            <span>Hommes</span>
-            <small>02</small>
-        </span>
-    </a>
+        <a href="#enfants" class="univers-card">
+            <img src="assets/images/kid-01.jpg" alt="Enfants">
 
-    <a href="#enfants" class="univers-card">
-        <img src="assets/images/kid-01.jpg" alt="Enfants">
+            <span class="univers-infos">
+                <span>Enfants</span>
+                <small>03</small>
+            </span>
+        </a>
 
-        <span class="univers-infos">
-            <span>Enfants</span>
-            <small>03</small>
-        </span>
-    </a>
+        <a href="#" class="univers-card univers-card-offset">
+            <img src="assets/images/baner-right-image-04.jpg" alt="Accessoires">
 
-    <a href="#" class="univers-card univers-card-offset">
-        <img src="assets/images/baner-right-image-04.jpg" alt="Accessoires">
+            <span class="univers-infos">
+                <span>Accessoires</span>
+                <small>04</small>
+            </span>
+        </a>
 
-        <span class="univers-infos">
-            <span>Accessoires</span>
-            <small>04</small>
-        </span>
-    </a>
-
-</div>
+    </div>
 
 </section>
 
