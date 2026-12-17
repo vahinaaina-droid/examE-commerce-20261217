@@ -31,7 +31,10 @@ Flight::route('GET /', function () {
     $produitModel = new ProduitModel(Flight::db());
     $listeProduit = $produitModel->getProduits();
     $modelCat = new Categorie(Flight::db());
-    Flight::render('home', ['listeProduit' => $listeProduit, 'categories' => $modelCat -> liste_categories()], 'contenu');
+    $produitFemme = $produitModel->getProduitsCategorie(1);
+    $produitHomme = $produitModel->getProduitsCategorie(2);
+    $produitEnfant = $produitModel->getProduitsCategorie(3);
+    Flight::render('home', ['listeProduit' => $listeProduit, 'categories' => $modelCat -> liste_categories(), 'catFemme' => $produitFemme, 'catHomme' => $produitHomme, 'catEnfant' => $produitEnfant], 'contenu');
     Flight::render('layout', [
         'title' => 'Hexashop - Atelier éditorial'
     ]);

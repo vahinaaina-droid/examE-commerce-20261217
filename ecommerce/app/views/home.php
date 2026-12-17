@@ -127,33 +127,16 @@
         <p>Des détails soignés, du jour au soir.</p>
         <a href="#" class="section-link">Tout voir</a>
     </div>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/women-01.jpg" alt="New Green Jacket">
-
-        <span class="nouveau-infos">
-            <span>New Green Jacket</span>
-            <strong>$75.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/women-02.jpg" alt="Classic Dress">
-
-        <span class="nouveau-infos">
-            <span>Classic Dress</span>
-            <strong>$45.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/women-03.jpg" alt="Spring Collection">
-
-        <span class="nouveau-infos">
-            <span>Spring Collection</span>
-            <strong>$130.00</strong>
-        </span>
-    </a>
+    <?php foreach ($catFemme as $proF) { ?>
+        <a href="/produit/<?=$proF['id']?>" class="nouveau-card">
+            <img src="<?= htmlspecialchars($proF['photo']) ?>" alt="New Green Jacket">
+    
+            <span class="nouveau-infos">
+                <span><?= htmlspecialchars($proF['nom']) ?></span>
+                <strong><?= htmlspecialchars($proF['prix']) ?></strong>
+            </span>
+        </a>
+    <?php } ?>
 
 </div>
 
@@ -166,32 +149,16 @@
         <a href="#" class="section-link">Tout voir</a>
     </div>
 
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/men-01.jpg" alt="Classic Spring">
-
-        <span class="nouveau-infos">
-            <span>Classic Spring</span>
-            <strong>$120.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/men-02.jpg" alt="Air Force 1 X">
-
-        <span class="nouveau-infos">
-            <span>Air Force 1 X</span>
-            <strong>$90.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/men-03.jpg" alt="Love Nana '20">
-
-        <span class="nouveau-infos">
-            <span>Love Nana ‘20</span>
-            <strong>$150.00</strong>
-        </span>
-    </a>
+    <?php foreach ($catHomme as $proH) { ?>
+        <a href="/produit/<?=$proH['id']?>" class="nouveau-card">
+            <img src="<?= htmlspecialchars($proH['photo']) ?>" alt="New Green Jacket">
+    
+            <span class="nouveau-infos">
+                <span><?= htmlspecialchars($proH['nom']) ?></span>
+                <strong><?= htmlspecialchars($proH['prix']) ?></strong>
+            </span>
+        </a>
+    <?php } ?>
 
 </div>
 
@@ -204,32 +171,16 @@
         <a href="#" class="section-link">Tout voir</a>
     </div>
 
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/kid-01.jpg" alt="School Collection">
-
-        <span class="nouveau-infos">
-            <span>School Collection</span>
-            <strong>$80.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/kid-02.jpg" alt="Summer Cap">
-
-        <span class="nouveau-infos">
-            <span>Summer Cap</span>
-            <strong>$12.00</strong>
-        </span>
-    </a>
-
-    <a href="#" class="nouveau-card">
-        <img src="assets/images/kid-03.jpg" alt="Classic Kid">
-
-        <span class="nouveau-infos">
-            <span>Classic Kid</span>
-            <strong>$30.00</strong>
-        </span>
-    </a>
+    <?php foreach ($catEnfant as $proE) { ?>
+        <a href="/produit/<?=$proE['id']?>" class="nouveau-card">
+            <img src="<?= htmlspecialchars($proE['photo']) ?>" alt="New Green Jacket">
+    
+            <span class="nouveau-infos">
+                <span><?= htmlspecialchars($proE['nom']) ?></span>
+                <strong><?= htmlspecialchars($proE['prix']) ?></strong>
+            </span>
+        </a>
+    <?php } ?>
 
 </div>
 
