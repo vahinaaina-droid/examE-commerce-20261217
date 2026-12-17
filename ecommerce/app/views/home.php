@@ -48,12 +48,22 @@
     </div>
 
 </section>
+<!-- Univers -->
 
-<div style="background:#4F5B3A;color:#F5EFE6;overflow:hidden">
-<div style="max-width:1280px;margin:0 auto;padding:34px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:40px">
-<span>Femmes</span><span>Hommes</span><span>Enfants</span><span>Accessoires</span>
-</div>
-</div>
+<section class="univers-section">
+
+    <div class="section-header">
+
+        <h2>
+            Quatre façons<br>
+            de s'habiller.
+        </h2>
+
+        <p>
+            Chaque univers a sa collection, ses coupes et ses nouveautés de la saison.
+        </p>
+
+    </div>
 
     <div class="univers-grid">
 
