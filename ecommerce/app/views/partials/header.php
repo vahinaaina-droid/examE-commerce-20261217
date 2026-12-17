@@ -1,3 +1,7 @@
+<div style="background:#F5EFE6;color:#1F1B16;font-family:'DM Sans',system-ui,sans-serif;line-height:1.5">
+
+<div style="background:#1F1B16;color:#F5EFE6;text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:12px 24px">Livraison offerte dès 100 $ · Nouvelle collection de printemps</div>
+
 <header style="max-width:1280px;margin:0 auto;padding:22px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px">
 <a href="#" style="font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:600;font-size:30px;letter-spacing:-.01em">Hexashop</a>
 <nav style="display:flex;flex-wrap:wrap;gap:8px 32px;font-size:15px;font-weight:500">

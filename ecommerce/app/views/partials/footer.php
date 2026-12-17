@@ -1,4 +1,3 @@
-
 <footer id="contact" style="background:#1F1B16;color:#E8E0D2">
 <div style="max-width:1280px;margin:0 auto;padding:80px 40px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:40px">
 <div style="display:flex;flex-direction:column;gap:14px"><span style="font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:600;font-size:32px;color:#F5EFE6">Hexashop</span><p style="margin:0;font-size:14px;max-width:260px">16501 Collins Ave, Sunny Isles Beach, FL 33160, United States</p><p style="margin:0;font-size:14px">hexashop@company.com<br>010-020-0340</p></div>
