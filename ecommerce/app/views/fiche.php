@@ -21,10 +21,12 @@
             <span class="fiche-categorie">Hommes</span>
 
             <h1 class="fiche-titre">
-                <?=$produit['nom']?> <em>1 X</em>
+                <?=$produit['nom']?>
             </h1>
 
-            <span class="fiche-prix"><?=$produit['prix']?></span>
+            <span class="fiche-prix" id="prix" data-prix="<?=$produit['prix']?>">
+                <?=$produit['prix']?> $
+            </span>
 
             <p class="fiche-description">
                 <?=$produit['descriptionProduit']?>
@@ -36,11 +38,11 @@
                     <span class="quantite-label">Quantité</span>
 
                     <div class="quantite-controle">
-                        <button type="button" id="dec" aria-label="Diminuer la quantité" class="quantite-btn">−</button>
+                        <button type="button" id="dec" aria-label="Diminuer la quantiteuantité" class="quantite-btn">−</button>
 
                         <span id="qty" class="quantite-valeur">1</span>
 
-                        <button type="button" id="inc" aria-label="Augmenter la quantité" class="quantite-btn">+</button>
+                        <button type="button" id="inc" aria-label="Augmenter la quantiteuantité" class="quantite-btn">+</button>
                     </div>
                 </div>
 
@@ -103,3 +105,28 @@
 
     </div>
 </section>
+
+<script>
+(function(){
+    var quantite = 1;
+    var prix = parseFloat(document.getElementById('prix').dataset.prix);
+
+    var quantitety = document.getElementById('qty');
+    var total = document.getElementById('total');
+
+    function maj(){
+        quantitety.textContent = quantite;
+        total.textContent = (prix * quantite).toFixed(2) + ' $';
+    }
+
+    document.getElementById('dec').addEventListener('click', function(){
+        quantite = Math.max(1, quantite - 1);
+        maj();
+    });
+
+    document.getElementById('inc').addEventListener('click', function(){
+        quantite = Math.min(99, quantite + 1);
+        maj();
+    });
+})();
+</script>
