@@ -15,7 +15,7 @@
 
 <?php foreach ($listeProduits as $p): ?>
     <a href="/produit/<?= $p['id'] ?>" class="lienP">
-        <img src="<?= $p['image1'] ?>" alt="<?= $p['nom'] ?>" class="imageP">
+        <img src="<?= $p['photo'] ?>" alt="<?= $p['nom'] ?>" class="imageP">
         <span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline">
             <span style="font-family:'Fraunces',Georgia,serif;font-size:24px">
                 <?= $p['nom'] ?>

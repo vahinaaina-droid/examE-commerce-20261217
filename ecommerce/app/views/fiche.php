@@ -75,33 +75,16 @@
 
     <div class="suggestions-grid">
 
-        <a href="single-product.html" class="suggestion-card">
-            <img src="assets/images/men-01.jpg" alt="Classic Spring">
+    <?php foreach($autreProduit as $produit){?>
+        <a href="/produit/<?=$produit['id']?>" class="suggestion-card">
+            <img src="<?=$produit['photo']?>" alt="Classic Spring">
 
             <span class="suggestion-infos">
-                <span class="suggestion-nom">Classic Spring</span>
-                <span class="suggestion-prix">$120.00</span>
+                <span class="suggestion-nom"><?=$produit['nom']?></span>
+                <span class="suggestion-prix">$<?=$produit['prix']?>/span>
             </span>
         </a>
-
-        <a href="single-product.html" class="suggestion-card">
-            <img src="assets/images/men-03.jpg" alt="Love Nana '20">
-
-            <span class="suggestion-infos">
-                <span class="suggestion-nom">Love Nana ‘20</span>
-                <span class="suggestion-prix">$150.00</span>
-            </span>
-        </a>
-
-        <a href="single-product.html" class="suggestion-card">
-            <img src="assets/images/women-01.jpg" alt="New Green Jacket">
-
-            <span class="suggestion-infos">
-                <span class="suggestion-nom">New Green Jacket</span>
-                <span class="suggestion-prix">$75.00</span>
-            </span>
-        </a>
-
+    <?php } ?>
     </div>
 </section>
 
