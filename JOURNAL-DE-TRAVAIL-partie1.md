@@ -12,7 +12,7 @@
 |---|---|
 | Promotion / groupe | |
 | Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Dépôt Git (URL) | https://github.com/vahinaaina-droid/examE-commerce-20261217.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
@@ -34,10 +34,10 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | | | | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | | | |
-| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | | |
-| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | | | `non fait` | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | | `non fait` | |
+| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | `non fait` | |
+| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
 
 ---
 
