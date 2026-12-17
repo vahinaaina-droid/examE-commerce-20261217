@@ -2,6 +2,8 @@
 require __DIR__ . '/../vendor/autoload.php';
 require __DIR__ . '/../app/models/ProduitModel.php';
 use app\models\ProduitModel;
+require __DIR__ . '/../app/models/Categorie.php';
+use app\models\Categorie;
 
 $pdo = new PDO('sqlite:' . __DIR__ . '/../data/produit.sqlite');
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
@@ -12,16 +14,21 @@ Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
 Flight::set('flight.log_errors', true);
 
-Flight::render('partials/header', ['categories' => $cats], 'header');
-Flight::render('partials/footer', [], 'footer');
+// Flight::render('partials/header', ['categories' => $cats], 'header');
+// Flight::render('partials/footer', [], 'footer');
 
 // Page d'accueil
-Flight::route('GET /', function () {
-    Flight::render('home', [], 'contenu');
-    Flight::render('layout', [
-        'title' => 'Hexashop - Atelier éditorial'
-    ]);
-});
+// Flight::route('GET /', function () {
+//     Flight::render('home', [], 'contenu');
+//     Flight::render('layout', [
+//         'title' => 'Hexashop - Atelier éditorial'
+//     ]);
+// });
+// Flight::route('GET /', function () {
+//     page('home', [
+//         'title' => 'Hexashop - Atelier éditorial'
+//     ]);
+// });
 
 // Page de tous les produits 
 Flight::route('GET /produits', function () {
@@ -41,4 +48,17 @@ Flight::route('GET /produit/@id:[0-9]+', function ($id) {
     ]);
 });
 
+// pour categories
+// function page($vue, $data = [])
+// {
+//     $categorieModel = new Categorie(Flight::get('db'));
+//     $categories = $categorieModel->liste_categories();
+//     $data['categories'] = $categories;
+//     Flight::render('partials/header', ['categories' => $categories], 'header');
+//     Flight::render('partials/footer', ['categories' => $categories], 'footer');
+//     Flight::render($vue, $data, 'contenu');
+//     Flight::render('layout', [
+//         'title' => $data['title']
+//     ]);
+// }
 Flight::start();
