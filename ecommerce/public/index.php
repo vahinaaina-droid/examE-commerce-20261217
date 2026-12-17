@@ -1,5 +1,6 @@
 <?php
 require __DIR__ . '/../vendor/autoload.php';
+use app\models\ProduitModel;
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
@@ -18,8 +19,7 @@ Flight::route('GET /', function () {
 
 // Page de tous les produits 
 Flight::route('GET /produits', function () {
-    $model = new ProduitModel();
-    Flight::render('produits', ['listeproduit', $model->getProduits()], 'contenu');
+    Flight::render('produits', [ProduitModel::class, 'getProduits'], 'contenu');
     Flight::render('layout', [
         'title' => 'Hexashop - Produits'
     ]);
