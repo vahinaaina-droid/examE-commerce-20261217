@@ -27,10 +27,10 @@ Flight::route('GET /produits', function () {
 
 // Fiche produit 
 Flight::route('GET /produit/@id:[0-9]+', function ($id) {
-    Flight::render('fiche', [], 'contenu');
+    $model = new ProduitModel();
+    Flight::render('fiche', ['produit', $model->getSingleProduit($id)], 'contenu');
     Flight::render('layout', [
-        'title' => 'Hexashop - Fiche produit',
-        'id' => $id
+        'title' => 'Hexashop - Fiche produit'
     ]);
 });
 
