@@ -1,6 +1,12 @@
 <?php
 require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/models/ProduitModel.php';
 use app\models\ProduitModel;
+
+$pdo = new PDO('sqlite:' . __DIR__ . '/../data/produit.sqlite');
+$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+Flight::set('db', $pdo);
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 Flight::set('flight.debug', true);
@@ -19,10 +25,9 @@ Flight::route('GET /', function () {
 
 // Page de tous les produits 
 Flight::route('GET /produits', function () {
-    Flight::render('produits', ['listeProduits' => ProduitModel::class, 'getProduits'], 'contenu');
-    Flight::render('layout', [
-        'title' => 'Hexashop - Produits'
-    ]);
+    $produitModel = new ProduitModel(Flight::get('db'));
+    $listeProduits = $produitModel->getProduits();
+    Flight::render('layout', ['title' => 'Hexashop - Produits','contenu' => Flight::view()->fetch('produits', ['listeProduits' => $listeProduits])]);
 });
 
 // Fiche produit 

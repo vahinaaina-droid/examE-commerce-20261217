@@ -14,7 +14,7 @@
 <a href="single-product.html" style="display:flex;flex-direction:column;gap:12px"><img src="assets/images/men-01.jpg" alt="Classic Spring" style="width:100%;aspect-ratio:370/390;object-fit:cover;border-radius:6px"><span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline"><span style="font-family:'Fraunces',Georgia,serif;font-size:24px">Classic Spring</span><span style="font-weight:700">$120.00</span></span></a>
 
 <?php foreach ($listeProduits as $p): ?>
-    <a href="/produit" class="lienP">
+    <a href="/produit/<?= $p['id'] ?>" class="lienP">
         <img src="<?= $p['image1'] ?>" alt="<?= $p['nom'] ?>" class="imageP">
         <span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline">
             <span style="font-family:'Fraunces',Georgia,serif;font-size:24px">

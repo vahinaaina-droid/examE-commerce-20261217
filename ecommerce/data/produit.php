@@ -21,9 +21,9 @@ $st = $pdo->prepare(
 );
 foreach ([
     [
-        'public/assets/images/men-02.jpg',
-        'public/assets/images/single-product-01.jpg',
-        'public/assets/images/single-product-02.jpg',
+        '/assets/images/men-02.jpg',
+        '/assets/images/single-product-01.jpg',
+        '/assets/images/single-product-02.jpg',
         'Hommes',
         'Air Force 1 X',
         90.00,
@@ -31,9 +31,9 @@ foreach ([
         1
     ],
     [
-        'public/assets/images/men-02.jpg',
-        'public/assets/images/single-product-01.jpg',
-        'public/assets/images/single-product-02.jpg',
+        '/assets/images/men-01.jpg',
+        '/assets/images/single-product-01.jpg',
+        '/assets/images/single-product-02.jpg',
         'Hommes',
         'Air Force 1 X',
         90.00,
