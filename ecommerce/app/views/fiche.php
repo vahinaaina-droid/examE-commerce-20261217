@@ -2,7 +2,7 @@
 <section class="fiche-section">
     <div class="breadcrumb">
         <a href="../">Accueil</a> &nbsp;/&nbsp;
-        <a href="products.html">Produits</a> &nbsp;/&nbsp;
+        <a href="../produits">Produits</a> &nbsp;/&nbsp;
         <span class="breadcrumb-current"><?=$produit['nom']?></span>
     </div>
 
