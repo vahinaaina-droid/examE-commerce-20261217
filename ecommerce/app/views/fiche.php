@@ -1,5 +1,5 @@
 <section style="max-width:1280px;margin:0 auto;padding:40px 40px 96px">
-<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6B6358;margin-bottom:32px"><a href="index.html">Accueil</a> &nbsp;/&nbsp; <a href="products.html">Produits</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Air Force 1 X</span></div>
+<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6B6358;margin-bottom:32px"><a href="../">Accueil</a> &nbsp;/&nbsp; <a href="products.html">Produits</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Air Force 1 X</span></div>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(520px,100%),1fr));gap:64px;align-items:start">
 

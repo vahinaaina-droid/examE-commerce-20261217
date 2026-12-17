@@ -1,5 +1,5 @@
 <section style="max-width:1280px;margin:0 auto;padding:40px 40px 24px">
-<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6B6358;margin-bottom:28px"><a href="index.html">Accueil</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Produits</span></div>
+<div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6B6358;margin-bottom:28px"><a href="../">Accueil</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Produits</span></div>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px">
 <h1 style="margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:92px;line-height:1;letter-spacing:-.03em">Tous nos <em style="color:#B4472B">produits.</em></h1>
 <p style="margin:0;max-width:340px;color:#4A433A;font-size:17px">Découvrez l'ensemble de nos pièces pour femmes, hommes et enfants.</p>
