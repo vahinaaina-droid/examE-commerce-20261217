@@ -8,7 +8,6 @@
 <a href="#" style="padding:8px 0;font-weight:700;border-bottom:2px solid #B4472B;color:#B4472B">Tout</a><a href="#" style="padding:8px 0">Femmes</a><a href="#" style="padding:8px 0">Hommes</a><a href="#" style="padding:8px 0">Enfants</a>
 </div>
 </section>
-
 <section style="max-width:1280px;margin:0 auto;padding:32px 40px 64px">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:48px 28px">
 

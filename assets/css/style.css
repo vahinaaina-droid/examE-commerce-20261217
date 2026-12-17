@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    background: #F5EFE6;
+    color: #1F1B16;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #B4472B;
+}

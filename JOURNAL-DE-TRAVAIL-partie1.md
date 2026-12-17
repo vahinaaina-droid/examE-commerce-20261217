@@ -21,8 +21,8 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | RAHAMISON | Raitra Lahatriniavo | 4947 | rrahamison@gmail.com | raitra08 (rrahamison@gmail.com) |
-| 2 | AINA NIRINA | Ny Antsa Vahina | 5018 | vahinaainanirina@gmail.com | vahinaaina-droid (vahinaainanirina@gmail.com) |
+| 1 | | | | | |
+| 2 | | | | | |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,8 +34,8 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | | | `non fait` | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | | `non fait` | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `en cours` | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | |  | `en cours` | |
 | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | `non fait` | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
 
@@ -48,7 +48,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+|17/12/2026 | 09:14| | AINA NIRINA Ny Antsa Vahina | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |`app/views/partials/header.php`, `app/views/partials/footer.php`,`app/views/acceuil.php`,`app/views/acceuil.php`,`app/views/fiche.php`,`app/views/layout.php`| | partiel |
 | | | | | | | | | |
 | | | | | | | | | |
 

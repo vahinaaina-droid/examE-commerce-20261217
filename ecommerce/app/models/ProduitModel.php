@@ -13,9 +13,9 @@ class ProduitModel
         $this->db = $db;
     }
 
-    public function modifierTaux($idC, $tauxMin, $tauxMax)
+    public function getProduits()
     {
-        $sql = "";
+        $sql = "SELECT * FROM PRODUITS";
         // return $this->db->query($sql)->fetchAll(PDO::FETCH_ASSOC);
     }
 
