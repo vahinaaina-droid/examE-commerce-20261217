@@ -26,7 +26,7 @@
         </div>
 
     </div>
-
+    <?php foreach($listeProduit as $pro) ?>
     <div class="hero-images">
 
         <img src="assets/images/left-banner-image.jpg"

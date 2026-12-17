@@ -17,7 +17,9 @@ Flight::render('partials/footer', [], 'footer');
 
 // Page d'accueil
 Flight::route('GET /', function () {
-    Flight::render('home', [], 'contenu');
+    $produitModel = new ProduitModel(Flight::get('db'));
+    $listeProduits = $produitModel->getProduits();
+    Flight::render('home', ['listeProduit' => $listeProduits ], 'contenu');
     Flight::render('layout', [
         'title' => 'Hexashop - Atelier éditorial'
     ]);
