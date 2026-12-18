@@ -17,7 +17,7 @@
     </div>
 
     <div class="produits-filtres">
-        <a href="#" class="filtre-actif">Tout</a>
+        <a href="/produits" class="filtre-actif">Tout</a>
         <?php foreach ($categories as $categorie) { ?>
             <a href="/categorie/<?= htmlspecialchars($categorie['id']) ?>"><?= htmlspecialchars($categorie['nom']) ?></a>
         <?php } ?>

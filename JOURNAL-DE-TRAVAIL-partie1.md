@@ -152,7 +152,7 @@ git shortlog -sne --all
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/images/...` du template ont-ils été remplacés par `/assets/images/...` ? | | Car assets se trouve dans le dossier public et il faut entrer a l'interieur du dossier ouis image |
+| Pourquoi les chemins `assets/images/...` du template ont-ils été remplacés par `/assets/images/...` ? | | c'est pour dire  au projet qu'elle part de la racine puis entre dans le fichier assets |
 | Pourquoi les styles écrits en ligne dans les pages du template ont-ils été regroupés dans `style.css` avec des variables CSS ? | | pour separer le style du contenu |
 | Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
 | Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | dans produit.php, car elle contenait le plus d css |
