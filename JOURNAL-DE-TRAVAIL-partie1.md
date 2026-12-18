@@ -35,9 +35,9 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | Vahina | Raitra | `terminé` | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | Raitra | Vahina |`en cours`| etape1|
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | |`non fait`| |
 | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | Raitra | Vahina + chatGpt | `terminé` | |
-| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | Vahina |Raitra | `terminé` |  etape3+description |
+| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | `non fait` | |
 
 ---
 
@@ -129,7 +129,8 @@ Stack trace:
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
 |---|---|---|---|---|---|---|
-| 2026/12/17 | E1 | 0 | Transformation des fichier en view et mettre tou style dans le fichier style.css | | | |
+| 2027/12/17 | E2 | 0 | Transformation des fichier en view et mettre tou style dans le fichier style.css | | | |
+
 ---
 
 ## 6. Contribution et compréhension
